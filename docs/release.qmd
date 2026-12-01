@@ -167,9 +167,10 @@ release number:
    sources and saving to `raw/`. Raw data is only saved intentionally as a
    separate commit/pull request. This is described in the build process in
    @sec-build. The main artifacts of the build process are the
-   `<package-name>_<version>.tar` file for sensitive and nonsensitive data and
-   the `<package-name>_<version>.zip` for an artifact that can be publicly
-   uploaded when the data is sensitive.
+               `<package-name>_<version>.tar` file for sensitive and
+               nonsensitive data and the `<package-name>_<version>.zip` for an
+               artifact that can be publicly uploaded when the data is
+               sensitive.
 
 4. Generate the changelog based on the commit messages since the last release.
    [git-cliff](https://decisions.seedcase-project.org/why-changelog-with-git-cliff/)
